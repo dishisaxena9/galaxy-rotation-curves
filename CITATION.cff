@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Saxena"
+    given-names: "Dishi"
+title: "galaxy-rotation-curves"
+version: 0.1.0-alpha
+date-released: 2026-12-12
+url: "https://github.com/dishisaxena9/galaxy-rotation-curves"
+keywords:
+  - astrophysics
+  - galaxy-rotation-curves
+  - dark-matter
+  - nfw-profile
+  - sparc
