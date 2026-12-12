@@ -2,14 +2,14 @@
 ## Overview
 This is an ongoing, self-driven astrophysics project analyzing galactic mass distributions using the SPARC (Spitzer Photometry & Accurate Rotation Curves) database (Lelli, McGaugh & Schombert 2016). By decomposing observed HI/Hα rotation curves into their baryonic components (gas, stellar disk, and bulge) derived from 3.6 μm Spitzer photometry, this project models various dark matter halo profiles across late-type galaxies.
 ## Physics and Methodology
-For each galaxy, the total baryonic circular velocity V<sub>bar</sub>(R) is computed from the SPARC mass model columns assuming stellar mass-to-light ratios Y<sub>disk</sub> = 0.5 and Y<sub>bul</sub> = 0.7:
+For each galaxy, the total baryonic circular velocity V<sub>bar</sub> is computed from the SPARC mass model columns assuming stellar mass-to-light ratios Y<sub>disk</sub> = 0.5 and Y<sub>bul</sub> = 0.7:
 <div align="center">
-V²<sub>bar</sub>(R) = |V<sub>gas</sub>|V<sub>gas</sub> + Y<sub>disk</sub>V²<sub>disk</sub> + Y<sub>bul</sub>V²<sub>bul</sub>
+V²<sub>bar</sub> = |V<sub>gas</sub>|V<sub>gas</sub> + Y<sub>disk</sub>V²<sub>disk</sub> + Y<sub>bul</sub>V²<sub>bul</sub>
 </div>
 <br>
 The remaining velocity discrepancy is modeled by fitting theoretical dark matter halo density profiles (e.g., NFW, Burkert, or Pseudo-Isothermal) such that:
 <div align="center">
-V²<sub>obs</sub>(R) = |V<sub>bar</sub>|V<sub>bar</sub> + V²<sub>DM</sub>(R)
+V²<sub>obs</sub> = |V<sub>bar</sub>|V<sub>bar</sub> + V²<sub>DM</sub>
 </div>
 <br>
 
