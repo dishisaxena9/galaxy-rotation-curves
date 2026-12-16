@@ -44,6 +44,8 @@ cd galaxy-rotation-curves</code>
 <code>cd notebooks/
 python -m notebook</code>
 
+**NOTE:** To view large notebooks without cloning, copy and paste the file URL into https://nbviewer.org
+
 ## Data Attribution
 
 This project uses publicly available data from the SPARC Database introduced by:
