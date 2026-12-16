@@ -26,7 +26,7 @@ V²<sub>obs</sub> = |V<sub>bar</sub>|V<sub>bar</sub> + V²<sub>DM</sub>
 
 - Language: Python 3
 - Scientific Computing: numpy, scipy, pandas
-- Visualization: matplotlib, tabulate
+- Visualization: matplotlib
 
 ## How to Run
 
@@ -40,6 +40,9 @@ cd galaxy-rotation-curves</code>
 <code>pip install -r requirements.txt</code>
 
 3. Run the exploratory notebooks in notebooks/
+
+<code>cd notebooks/
+python -m notebook</code>
 
 ## Data Attribution
 
