@@ -2,5 +2,4 @@ numpy
 scipy
 pandas
 matplotlib
-tabulate
 jupyter
